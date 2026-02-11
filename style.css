@@ -1,0 +1,130 @@
+body {
+  background-color: rgba(0, 47, 255, 0.399);
+}
+
+h1,h2,h3 { font-family: Calibri, sans-serif;
+  font-weight:  800;
+  color: rgb(62, 62, 181);
+  margin: 20px;
+}
+
+h4 {font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-style: italic;
+  font-size: 22px;
+  color: rgb(109, 168, 54)
+}
+
+div {
+  font-family: Calibri, sans-serif;
+  border-radius: 10px;
+  background: white;
+  padding: 32px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.5);
+  text-align: center;
+}
+
+.social li {
+  width: auto;
+  display: block;
+}
+
+.social {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.container {
+  width: 800px;
+  margin: 0 auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.container:hover {
+  transform: translateY(-4px) rotateX(1.5deg);
+}
+
+#profileimage{
+  border-radius: 50%;
+  width: 125px;
+  box-shadow: 0px 5px 14px black;
+  margin: 24px auto;
+  border: solid rgba(0,0,0,.5);
+}
+
+.social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+}
+
+a:hover {
+  color: rgb(226, 150, 19);
+  transform: translateY(-2px);
+}
+
+.button{
+  color: rgb(0, 0, 0);
+  transform: translateY(0);
+  background-color: rgb(200, 200, 200);
+  border-radius: 10px;
+  margin: 0 auto;
+  margin-top: 30px;
+  padding: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0px 5px 20px rgb(61, 61, 61);;
+  display: block;
+  width: 200px;
+}
+
+
+
+.visually-hidden {
+  position: absolute;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+}
+
+a:focus {
+  outline: 2px solid blue;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a {
+    transition: color 0.3s ease;
+  }
+}
+
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+
+.social i { font-size: 30px; }
